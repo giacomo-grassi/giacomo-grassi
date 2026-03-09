@@ -39,4 +39,4 @@ Backtesting framework for cross-asset and volatility-based strategies.
 
 ## Contact
 
-LinkedIn: [your link here]
+LinkedIn: www.linkedin.com/in/giacomo-grassi-326746273
